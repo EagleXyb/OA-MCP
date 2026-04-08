@@ -8,7 +8,6 @@ from utils.logger import logger
 mcp = FastMCP(
     name=settings.MCP_SERVER_NAME,
     version=settings.MCP_SERVER_VERSION,
-    description="MCP Server for OA & CRM Enterprise Integration - 支持OA审批、员工查询、CRM客户管理、销售统计等企业业务",
 )
 
 register_oa_tools(mcp)
